@@ -1,0 +1,19 @@
+{
+  "id": "a3676cb8-9b9b-483d-b751-cf509aa6c249",
+  "name": "Post Mockoon",
+  "collection": "Mockoon",
+  "method": "POST",
+  "url": "http://localhost:3000/content/{{password}}",
+  "headers": {},
+  "params": {},
+  "body_type": "none",
+  "body_content": "",
+  "body_form": null,
+  "auth_type": "none",
+  "auth_data": null,
+  "timeout": 0,
+  "follow_redirects": true,
+  "verify_ssl": true,
+  "created_at": "2026-03-25T09:18:47Z",
+  "updated_at": "2026-03-25T09:18:47Z"
+}
